@@ -76,7 +76,7 @@
   "traveler_badges": {
     "note": "여행자가 스스로 체크해 모으는 실천 표시다. 위치나 행동을 추적하지 않는다. 제안 단계이며 화면은 없다.",
     "items": [
-      { "id": "T1", "name": "미리 확인", "action": "방문 전 체크를 마치고 판정과 근거를 읽었다", "related_cards": ["udo-vehicle-restriction-2026-715"] },
+      { "id": "T1", "name": "미리 확인", "action": "방문 전에 우도 차량 운행제한 공고의 대상과 기간을 확인했다", "related_cards": ["udo-vehicle-restriction-2026-715"] },
       { "id": "T2", "name": "느린 이동", "action": "도보, 자전거, 전기 이동수단, 대중교통을 골랐다", "related_cards": ["udo-vehicle-restriction-2026-715"] },
       { "id": "T3", "name": "쉬는 오름 지키기", "action": "자연휴식년제 중인 오름 대신 열려 있는 오름을 골랐다", "related_cards": ["jeju-oreum-rest-year"] },
       { "id": "T4", "name": "흔적 없이", "action": "오름에서 취사와 야영을 하지 않았고 쓰레기를 되가져왔다", "related_cards": ["jeju-oreum-vehicle-cooking-camping-2026-140"] },
